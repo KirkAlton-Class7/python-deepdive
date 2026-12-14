@@ -1,0 +1,7 @@
+execution_id: INIT-8bb1df4060bf
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:49+00:00"
+commit: 2ffc63bcecb56bae19ced9a265e31e26c82b57df
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/python-deepdive
+observations: KirkAlton-Class7/python-deepdive contains 591 tracked paths in the analyzed source tree. The largest recognized file groups are Jupyter notebooks (313 .ipynb files), Python (67 .py files), Markdown (1 .md files).

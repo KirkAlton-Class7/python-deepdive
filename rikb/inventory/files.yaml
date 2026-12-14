@@ -1,0 +1,16 @@
+revision: 2ffc63bcecb56bae19ced9a265e31e26c82b57df
+total: 591
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .ipynb
+    count: 313
+    kind: Jupyter notebooks
+  - extension: .py
+    count: 67
+    kind: Python
+  - extension: .md
+    count: 1
+    kind: Markdown
+reproduce: git ls-tree -r --name-only <revision>
